@@ -1,6 +1,7 @@
 {
   "name": "v8-app-template",
   "version": "1.0.0",
+  "homepage": "https://thesaltedolive.c36.airoapp.ai/",
   "type": "module",
   "imports": {
     "#airo/secrets": "./airo-secrets/src/index.ts"

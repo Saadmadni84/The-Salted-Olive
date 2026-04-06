@@ -1,5 +1,7 @@
 # V8 App Template
 
+🌍 **Live Website:** [https://thesaltedolive.c36.airoapp.ai/](https://thesaltedolive.c36.airoapp.ai/)
+
 A modern, production-ready web application template built with Vite, React, and TypeScript. Designed for AI-assisted development with component introspection, layout systems, and excellent developer experience.
 
 ## 🚀 Features
